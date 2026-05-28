@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل المشاريع | صناع الغد 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for premium icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container header-container">
+            <div class="logo-section">
+                <img src="logo.jpg" alt="شعار صناع الغد">
+                <div class="logo-text">
+                    <span class="logo-title">صناع الغد 2026</span>
+                    <span class="logo-subtitle">جمعية الرياض للابتكار والتنمية</span>
+                </div>
+            </div>
+            
+            <button class="hamburger" id="hamburger-menu" aria-label="القائمة">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                <li><a href="timeline.html" class="nav-link">البرنامج الزمني</a></li>
+                <li><a href="register.html" class="nav-link active">تسجيل المشاريع</a></li>
+                <li><a href="register.html" class="nav-link btn-header">سجل الآن <i class="fa-solid fa-arrow-left" style="margin-right: 8px;"></i></a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Register Hero Header -->
+    <section class="hero" style="padding: 40px 0 20px 0; text-align: center;">
+        <div class="container">
+            <h1 class="hero-title" style="font-size: 2.3rem; margin-bottom: 12px;">استمارة الترشح الرسمية</h1>
+            <p class="hero-desc" style="margin: 0 auto; max-width: 600px;">
+                الرجاء ملء الحقول التالية بعناية ودقة. سيتم مراجعة كافة الطلبات من قِبل اللجنة المنظمة لجمعية الرياض والشركاء لتقييم ترشحكم.
+            </p>
+        </div>
+    </section>
+
+    <!-- Multi-Step Form Section -->
+    <section class="register-section">
+        <div class="container">
+            <div class="form-wrapper">
+                
+                <!-- Progress Stepper Header -->
+                <div class="form-progress-bar-container">
+                    <div class="form-progress-line" id="form-progress-line"></div>
+                    
+                    <div class="progress-step active" data-step="1">
+                        <div class="step-circle">1</div>
+                        <span class="step-label">المعلومات الشخصية</span>
+                    </div>
+                    
+                    <div class="progress-step" data-step="2">
+                        <div class="step-circle">2</div>
+                        <span class="step-label">تفاصيل المشروع</span>
+                    </div>
+                    
+                    <div class="progress-step" data-step="3">
+                        <div class="step-circle">3</div>
+                        <span class="step-label">الفريق والملفات</span>
+                    </div>
+                </div>
+
+                <!-- Actual Form -->
+                <form id="registration-form" class="form-body">
+                    
+                    <!-- STEP 1: Personal Details -->
+                    <div class="form-step-content active" data-step="1">
+                        <h3 style="margin-bottom: 24px; color: var(--primary-blue-dark); font-size: 1.25rem; border-bottom: 2px solid var(--primary-yellow-light); padding-bottom: 10px;">
+                            <i class="fa-solid fa-user-tie" style="margin-left: 8px; color: var(--primary-yellow);"></i>
+                            المعلومات الشخصية والاتصال
+                        </h3>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="full-name">الاسم الكامل لحامل المشروع (رئيس الفريق) <span>*</span></label>
+                            <input type="text" id="full-name" class="form-control" placeholder="أدخل اسمك الكامل الثلاثي" required>
+                        </div>
+
+                        <div class="form-group-grid">
+                            <div class="form-group">
+                                <label class="form-label" for="age">السن / العمر <span>*</span></label>
+                                <input type="number" id="age" class="form-control" placeholder="مثال: 22" min="18" max="45" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="city">المدينة / الجماعة الترابية <span>*</span></label>
+                                <select id="city" class="form-control" required>
+                                    <option value="" disabled selected>اختر الجماعة التابع لها</option>
+                                    <option value="khouribga">خريبكة</option>
+                                    <option value="oued-zem">وادي زم</option>
+                                    <option value="bejaad">أبي الجعد</option>
+                                    <option value="boujniba">بوجنيبة</option>
+                                    <option value="hattane">حطان</option>
+                                    <option value="boulanouare">بولنوار</option>
+                                    <option value="other">جماعة أخرى بإقليم خريبكة</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group-grid">
+                            <div class="form-group">
+                                <label class="form-label" for="phone">رقم الهاتف (الواتساب) <span>*</span></label>
+                                <input type="tel" id="phone" class="form-control" placeholder="06XXXXXXXX" pattern="[0-9]{10}" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="email">البريد الإلكتروني <span>*</span></label>
+                                <input type="email" id="email" class="form-control" placeholder="example@email.com" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- STEP 2: Project Details -->
+                    <div class="form-step-content" data-step="2">
+                        <h3 style="margin-bottom: 24px; color: var(--primary-blue-dark); font-size: 1.25rem; border-bottom: 2px solid var(--primary-yellow-light); padding-bottom: 10px;">
+                            <i class="fa-solid fa-lightbulb" style="margin-left: 8px; color: var(--primary-yellow);"></i>
+                            تفاصيل الفكرة أو المشروع
+                        </h3>
+
+                        <div class="form-group">
+                            <label class="form-label" for="project-name">اسم المشروع / الفكرة <span>*</span></label>
+                            <input type="text" id="project-name" class="form-control" placeholder="أدخل اسماً متميزاً لمشروعك" required>
+                        </div>
+
+                        <div class="form-group-grid">
+                            <div class="form-group">
+                                <label class="form-label" for="project-category">مجال المشروع <span>*</span></label>
+                                <select id="project-category" class="form-control" required>
+                                    <option value="" disabled selected>اختر مجال تخصص فكرتك</option>
+                                    <option value="tech">التكنولوجيا والحلول الرقمية</option>
+                                    <option value="agriculture">الفلاحة والصناعة الغذائية</option>
+                                    <option value="green">البيئة والطاقات المتجددة</option>
+                                    <option value="craft">الصناعة التقليدية والمنتجات المحلية</option>
+                                    <option value="services">الخدمات العامة والتجارة</option>
+                                    <option value="social">الريادة الاجتماعية والتضامنية</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="project-stage">المرحلة الحالية للمشروع <span>*</span></label>
+                                <select id="project-stage" class="form-control" required>
+                                    <option value="" disabled selected>اختر مرحلة التقدم</option>
+                                    <option value="idea">مجرد فكرة مكتوبة</option>
+                                    <option value="prototype">نموذج أولي مبدئي (Prototype)</option>
+                                    <option value="mvp">منتج/خدمة جاهزة للإطلاق التجريبي (MVP)</option>
+                                    <option value="started">مشروع قائم فعلياً ويحتاج تطوير</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="project-desc">وصف فكرة المشروع وكيف يحل المشكلة <span>*</span></label>
+                            <textarea id="project-desc" class="form-control" placeholder="اشرح بوضوح فكرة مشروعك، ما هي المشكلة التي يعالجها، ومن هم عملاؤك المستهدفون (لا تقل عن 100 كلمة)" required></textarea>
+                        </div>
+                    </div>
+
+                    <!-- STEP 3: Team and Files (With dynamic fields up to 3 extra members max) -->
+                    <div class="form-step-content" data-step="3">
+                        <h3 style="margin-bottom: 24px; color: var(--primary-blue-dark); font-size: 1.25rem; border-bottom: 2px solid var(--primary-yellow-light); padding-bottom: 10px;">
+                            <i class="fa-solid fa-users" style="margin-left: 8px; color: var(--primary-yellow);"></i>
+                            الفريق والملفات الداعمة
+                        </h3>
+
+                        <div class="form-group">
+                            <label class="form-label" for="team-size">عدد أعضاء الفريق (بما فيهم رئيس الفريق) <span>*</span></label>
+                            <select id="team-size" class="form-control" required>
+                                <option value="1">فرد واحد (أنا فقط)</option>
+                                <option value="2">عضوان (رئيس الفريق + عضو إضافي)</option>
+                                <option value="3">3 أعضاء (رئيس الفريق + عضوان إضافيان)</option>
+                                <option value="4">4 أعضاء أو أكثر (رئيس الفريق + 3 أعضاء إضافيين كحد أقصى للبيانات)</option>
+                            </select>
+                        </div>
+
+                        <!-- Dynamic Additional Members Section (Toggled via JS) -->
+                        <div id="additional-members-section" style="display: none; background-color: var(--bg-light); padding: 20px; border-radius: var(--radius-md); border-right: 4px solid var(--primary-blue); margin-bottom: 24px;">
+                            <h4 style="font-size: 1rem; margin-bottom: 16px; color: var(--primary-blue-dark);"><i class="fa-solid fa-user-plus" style="margin-left: 8px;"></i>بيانات الأعضاء الإضافيين <span style="font-weight: normal; color: var(--text-muted); font-size: 0.8rem;">(اختيارية في حال عدم اكتمال البيانات)</span></h4>
+                            
+                            <!-- Member 1 Field Set -->
+                            <div id="member-field-1" class="member-field-group" style="display: none; margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px dashed var(--border-color);">
+                                <h5 style="font-size: 0.9rem; margin-bottom: 10px; color: var(--text-muted);">بيانات العضو الثاني</h5>
+                                <div class="form-group-grid">
+                                    <div class="form-group" style="margin-bottom: 0;">
+                                        <label class="form-label" style="font-size: 0.85rem;">الاسم الشخصي والعائلي</label>
+                                        <input type="text" id="member1-name" class="form-control" style="padding: 8px 12px; font-size: 0.9rem;" placeholder="اسم العضو الثاني">
+                                    </div>
+                                    <div class="form-group" style="margin-bottom: 0;">
+                                        <label class="form-label" style="font-size: 0.85rem;">الدور / التخصص بالمشروع</label>
+                                        <input type="text" id="member1-role" class="form-control" style="padding: 8px 12px; font-size: 0.9rem;" placeholder="مثال: مسؤول تقني، تسويق">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Member 2 Field Set -->
+                            <div id="member-field-2" class="member-field-group" style="display: none; margin-bottom: 16px; padding-bottom: 16px; border-bottom: 1px dashed var(--border-color);">
+                                <h5 style="font-size: 0.9rem; margin-bottom: 10px; color: var(--text-muted);">بيانات العضو الثالث</h5>
+                                <div class="form-group-grid">
+                                    <div class="form-group" style="margin-bottom: 0;">
+                                        <label class="form-label" style="font-size: 0.85rem;">الاسم الشخصي والعائلي</label>
+                                        <input type="text" id="member2-name" class="form-control" style="padding: 8px 12px; font-size: 0.9rem;" placeholder="اسم العضو الثالث">
+                                    </div>
+                                    <div class="form-group" style="margin-bottom: 0;">
+                                        <label class="form-label" style="font-size: 0.85rem;">الدور / التخصص بالمشروع</label>
+                                        <input type="text" id="member2-role" class="form-control" style="padding: 8px 12px; font-size: 0.9rem;" placeholder="مثال: مسؤول مالي، مصمم">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Member 3 Field Set (Max 3 additional members) -->
+                            <div id="member-field-3" class="member-field-group" style="display: none; margin-bottom: 0;">
+                                <h5 style="font-size: 0.9rem; margin-bottom: 10px; color: var(--text-muted);">بيانات العضو الرابع</h5>
+                                <div class="form-group-grid">
+                                    <div class="form-group" style="margin-bottom: 0;">
+                                        <label class="form-label" style="font-size: 0.85rem;">الاسم الشخصي والعائلي</label>
+                                        <input type="text" id="member3-name" class="form-control" style="padding: 8px 12px; font-size: 0.9rem;" placeholder="اسم العضو الرابع">
+                                    </div>
+                                    <div class="form-group" style="margin-bottom: 0;">
+                                        <label class="form-label" style="font-size: 0.85rem;">الدور / التخصص بالمشروع</label>
+                                        <input type="text" id="member3-role" class="form-control" style="padding: 8px 12px; font-size: 0.9rem;" placeholder="مثال: تطوير أعمال">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label class="form-label" for="pitch-deck">رابط ملف عرض المشروع (Pitch Deck / Drive Link) <span style="color: var(--text-muted); font-weight: normal;">(اختياري)</span></label>
+                            <input type="url" id="pitch-deck" class="form-control" placeholder="https://drive.google.com/... (رابط العرض أو ملف الـ PDF لتعريف مشروعك)">
+                        </div>
+
+                        <div class="form-group" style="margin-top: 32px;">
+                            <label class="custom-option">
+                                <input type="checkbox" id="terms-agree" style="width: 18px; height: 18px; accent-color: var(--primary-blue);" required>
+                                <span style="font-size: 0.9rem; font-weight: 600; color: var(--text-main);">
+                                    أقر بأن كافة البيانات المدخلة صحيحة، وأوافق على الالتزام بحضور الورشات التدريبية للبوتكامب في حال تأهل مشروعي.
+                                </span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Form Buttons Footer -->
+                    <div class="form-footer">
+                        <button type="button" class="btn btn-secondary" id="btn-prev" style="display: none;"><i class="fa-solid fa-arrow-right" style="margin-left: 8px;"></i> السابق</button>
+                        <span style="flex-grow: 1;"></span>
+                        <button type="button" class="btn btn-primary" id="btn-next">التالي <i class="fa-solid fa-arrow-left" style="margin-right: 8px;"></i></button>
+                        <button type="submit" class="btn btn-primary" id="btn-submit" style="display: none; background: linear-gradient(135deg, var(--success) 0%, #059669 100%); box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);">إرسال الترشيح <i class="fa-solid fa-check" style="margin-right: 8px;"></i></button>
+                    </div>
+
+                </form>
+
+                <!-- Success Box (Hidden initially) -->
+                <div class="success-message-box" id="success-box" style="display: none;">
+                    <div class="success-icon-container">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                    <h2 style="color: var(--success); font-size: 1.8rem; margin-bottom: 12px; font-family: var(--font-header);">تم إرسال طلبك بنجاح!</h2>
+                    <p style="color: var(--text-muted); max-width: 500px; margin: 0 auto 32px auto; font-size: 1.05rem;">
+                        شكراً لك على الترشح لمسابقة صناع الغد 2026. لقد تم حفظ بياناتك وسيصلك بريد إلكتروني ورسالة تأكيد على الواتساب قريباً بعد مراجعة الطلب من اللجنة المنظمة لـ <strong>جمعية الرياض</strong>.
+                    </p>
+                    <a href="index.html" class="btn btn-primary">العودة للرئيسية <i class="fa-solid fa-house" style="margin-right: 10px;"></i></a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="logo-section" style="margin-bottom: 20px;">
+                    <img src="logo.jpg" alt="شعار صناع الغد" style="filter: brightness(0) invert(1);">
+                    <div class="logo-text">
+                        <span class="logo-title" style="background: none; -webkit-text-fill-color: initial; color: white;">صناع الغد 2026</span>
+                        <span class="logo-subtitle" style="color: var(--primary-yellow);">جمعية الرياض للابتكار</span>
+                    </div>
+                </div>
+                <p class="footer-desc">جمعية الرياض بخريبكة تسعى لدعم طاقات الشباب وتمكينهم وتوفير شروط نجاح مبادراتهم لخلق مقاولات ناجحة تساهم في التنمية المستدامة للإقليم.</p>
+                <div class="social-links">
+                    <a href="#" class="social-btn"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="social-btn"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>روابط سريعة</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="timeline.html">البرنامج الزمني</a></li>
+                    <li><a href="register.html">استمارة التسجيل</a></li>
+                    <li><a href="timeline.html">شروط المشاركة</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>معلومات التواصل</h4>
+                <ul class="footer-links" style="pointer-events: none;">
+                    <li><i class="fa-solid fa-location-dot" style="margin-left: 8px; color: var(--primary-yellow);"></i> مدينة الابتكار والريادة، خريبكة</li>
+                    <li><i class="fa-solid fa-envelope" style="margin-left: 8px; color: var(--primary-yellow);"></i> contact@riad-association.org</li>
+                    <li><i class="fa-solid fa-phone" style="margin-left: 8px; color: var(--primary-yellow);"></i> +212 523 490000</li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            جميع الحقوق محفوظة © صناع الغد 2026 - جمعية الرياض للابتكار والتنمية والمقاولة.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
